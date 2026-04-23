@@ -1,0 +1,24 @@
+# Environnement Python
+venv/
+
+# Spark / Java
+*.log
+derby.log
+metastore_db/
+spark-warehouse/
+
+# Données brutes (trop lourdes pour GitHub)
+data/KDDTrain+.txt
+data/KDDTest+.txt
+data/processed/
+
+# Modèles sauvegardés (trop lourds)
+models/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
